@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "@opencode-ds/ui/styles.css";
+
+@layer base {
+  body {
+    @apply bg-surface-base font-sans text-body text-content-base antialiased;
+  }
+}
